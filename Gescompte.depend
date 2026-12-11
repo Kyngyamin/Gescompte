@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1779190962 source:c:\users\pc\desktop\cours l2\cours c++\gescompte\main.cpp
+	<iostream>
+	"compte.h"
+	<vector>
+	<cstdlib>
+
+1779191121 source:c:\users\pc\desktop\cours l2\cours c++\gescompte\compte.cpp
+	"compte.h"
+	<sstream>
+	<iostream>
+
+1779189535 c:\users\pc\desktop\cours l2\cours c++\gescompte\compte.h
+	<string>
+
